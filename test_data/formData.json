@@ -1,0 +1,13 @@
+{
+  "validUser": {
+    "name":"John Doe",
+    "email":"john@test.com",
+    "phone":"9876543210",
+    "address":"Bangalore,India",
+    "gender":"male",
+    "day":"Monday",
+    "country":"United States",
+    "color":"Red",
+    "animal":"Dog"
+  }
+}
